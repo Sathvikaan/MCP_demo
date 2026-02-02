@@ -1,0 +1,12 @@
+<template>
+     <lightning-card>
+         <div class="slds-p-left_medium">
+        <lightning-input type="checkbox" label="Show Content" onchange={handleCheckboxChange}></lightning-input>
+     <template if:true={isVisible}>
+        <p>The content is visible.</p>
+    </template>
+    <template if:false={isVisible}>
+        <p>The content is hidden.</p>
+    </template></div>
+        </lightning-card>
+</template>
